@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/crhntr/httplog v1.4.0
 	github.com/crhntr/sse v0.1.0
-	github.com/mattn/go-sqlite3 v1.14.54
+	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/typelate/dom v0.10.0
 )
 
